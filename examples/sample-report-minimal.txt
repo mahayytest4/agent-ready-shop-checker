@@ -1,0 +1,39 @@
+Agent-Ready Shop Checker — https://example.com/
+Score: 9/100 (2/22 weighted checks)
+
+Passed:
+  [ok]   reachable_https — status=200 final=https://example.com/
+
+Failed — concrete fixes:
+  [fail] title — Shop
+         fix: Add a descriptive <title> with the shop name and what it sells.
+  [fail] meta_description — missing/short
+         fix: Add a meta description (40+ chars): what the shop is, where, and how to order.
+  [fail] viewport_mobile — missing
+         fix: Add <meta name="viewport" content="width=device-width, initial-scale=1">.
+  [fail] lang_declared — lang=missing dir=missing
+         fix: Declare the page language, e.g. <html lang="ar" dir="rtl">.
+  [fail] schema_business — types=none (no valid JSON-LD)
+         fix: Add Schema.org JSON-LD for the business (Restaurant, CafeOrCoffeeShop, Store, LocalBusiness...) with name and url.
+  [fail] opening_hours — missing in JSON-LD
+         fix: Add openingHours to the JSON-LD so agents can answer 'are they open?'.
+  [fail] telephone_in_schema — missing in JSON-LD
+         fix: Add telephone (international format) to the JSON-LD.
+  [fail] address_in_schema — missing in JSON-LD
+         fix: Add a PostalAddress to the JSON-LD.
+  [fail] menu_in_schema — missing in JSON-LD
+         fix: Link the menu from the JSON-LD with hasMenu.
+  [fail] sameAs_profiles — missing in JSON-LD
+         fix: Add sameAs links to the shop's profiles (Instagram, Facebook, Google Business) so agents can cross-check identity.
+  [fail] whatsapp_link — 0 WhatsApp link(s)
+         fix: Add a https://wa.me/<number> order/contact link.
+  [fail] tel_link — no tel: link
+         fix: Add a tel:+<number> link so calling is one tap / one action.
+  [fail] maps_link — no maps link
+         fix: Link the shop location (Google Maps / OpenStreetMap) for directions.
+  [fail] prices_visible_text — no price+currency pattern in visible text
+         fix: Print prices as text with a currency (e.g. '2.50 JOD'), not only inside images; agents cannot read prices baked into photos.
+  [fail] image_alt_coverage — 0/2 images have alt text
+         fix: Give product/menu images meaningful alt text.
+
+Note: this score only measures machine-readable facts. It does not promise sales, ranking, or AI recommendations.

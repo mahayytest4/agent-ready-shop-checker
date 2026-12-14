@@ -1,0 +1,130 @@
+{
+  "url": "https://example.com/",
+  "final_url": "https://example.com/",
+  "score": 100,
+  "verdict": "audited",
+  "passed_weight": 23,
+  "total_weight": 23,
+  "detail": "",
+  "checks": [
+    {
+      "id": "reachable_https",
+      "ok": true,
+      "weight": 2,
+      "detail": "status=200 final=https://example.com/",
+      "fix": ""
+    },
+    {
+      "id": "title",
+      "ok": true,
+      "weight": 1,
+      "detail": "مقهى تجريبي — المنيو والطلب",
+      "fix": ""
+    },
+    {
+      "id": "meta_description",
+      "ok": true,
+      "weight": 1,
+      "detail": "مقهى تجريبي في عمّان، قهوة مختصة وفطور شرقي، اطلب عبر واتساب أو اتصل بنا مباشرة",
+      "fix": ""
+    },
+    {
+      "id": "viewport_mobile",
+      "ok": true,
+      "weight": 1,
+      "detail": "width=device-width, initial-scale=1",
+      "fix": ""
+    },
+    {
+      "id": "lang_declared",
+      "ok": true,
+      "weight": 1,
+      "detail": "lang=ar dir=rtl",
+      "fix": ""
+    },
+    {
+      "id": "rtl_direction",
+      "ok": true,
+      "weight": 1,
+      "detail": "lang=ar dir=rtl",
+      "fix": ""
+    },
+    {
+      "id": "schema_business",
+      "ok": true,
+      "weight": 3,
+      "detail": "types=['CafeOrCoffeeShop', 'PostalAddress']",
+      "fix": ""
+    },
+    {
+      "id": "opening_hours",
+      "ok": true,
+      "weight": 2,
+      "detail": "present",
+      "fix": ""
+    },
+    {
+      "id": "telephone_in_schema",
+      "ok": true,
+      "weight": 2,
+      "detail": "present",
+      "fix": ""
+    },
+    {
+      "id": "address_in_schema",
+      "ok": true,
+      "weight": 1,
+      "detail": "present",
+      "fix": ""
+    },
+    {
+      "id": "menu_in_schema",
+      "ok": true,
+      "weight": 1,
+      "detail": "present",
+      "fix": ""
+    },
+    {
+      "id": "sameAs_profiles",
+      "ok": true,
+      "weight": 1,
+      "detail": "present",
+      "fix": ""
+    },
+    {
+      "id": "whatsapp_link",
+      "ok": true,
+      "weight": 2,
+      "detail": "1 WhatsApp link(s)",
+      "fix": ""
+    },
+    {
+      "id": "tel_link",
+      "ok": true,
+      "weight": 1,
+      "detail": "tap-to-call present",
+      "fix": ""
+    },
+    {
+      "id": "maps_link",
+      "ok": true,
+      "weight": 1,
+      "detail": "directions link present",
+      "fix": ""
+    },
+    {
+      "id": "prices_visible_text",
+      "ok": true,
+      "weight": 1,
+      "detail": "e.g. '2.50 دينار'",
+      "fix": ""
+    },
+    {
+      "id": "image_alt_coverage",
+      "ok": true,
+      "weight": 1,
+      "detail": "1/1 images have alt text",
+      "fix": ""
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+Agent-Ready Shop Checker — https://example.com/
+Score: 100/100 (23/23 weighted checks)
+
+Passed:
+  [ok]   reachable_https — status=200 final=https://example.com/
+  [ok]   title — مقهى تجريبي — المنيو والطلب
+  [ok]   meta_description — مقهى تجريبي في عمّان، قهوة مختصة وفطور شرقي، اطلب عبر واتساب أو اتصل بنا مباشرة
+  [ok]   viewport_mobile — width=device-width, initial-scale=1
+  [ok]   lang_declared — lang=ar dir=rtl
+  [ok]   rtl_direction — lang=ar dir=rtl
+  [ok]   schema_business — types=['CafeOrCoffeeShop', 'PostalAddress']
+  [ok]   opening_hours — present
+  [ok]   telephone_in_schema — present
+  [ok]   address_in_schema — present
+  [ok]   menu_in_schema — present
+  [ok]   sameAs_profiles — present
+  [ok]   whatsapp_link — 1 WhatsApp link(s)
+  [ok]   tel_link — tap-to-call present
+  [ok]   maps_link — directions link present
+  [ok]   prices_visible_text — e.g. '2.50 دينار'
+  [ok]   image_alt_coverage — 1/1 images have alt text
+
+Note: this score only measures machine-readable facts. It does not promise sales, ranking, or AI recommendations.

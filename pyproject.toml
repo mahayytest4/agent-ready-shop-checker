@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-ready-shop-checker"
+version = "0.1.0"
+description = "Audit a shop/menu page for machine-readable facts an AI agent needs: Schema.org data, contact/order links, visible prices, llms.txt/robots/sitemap."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Mahmoud Ayyash" }]
+keywords = ["schema.org", "llms.txt", "ai-agents", "local-business", "seo", "rtl", "whatsapp"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Internet :: WWW/HTTP",
+]
+
+[project.scripts]
+agent-ready-shop-checker = "agent_ready_shop_checker.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/mahayytest4/agent-ready-shop-checker"
+Issues = "https://github.com/mahayytest4/agent-ready-shop-checker/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
