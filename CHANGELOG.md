@@ -6,6 +6,14 @@ uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-14
+
+### Fixed
+
+- `/llms.txt` check no longer passes when an SPA host serves its
+  `index.html` fallback (status 200, HTML body) for that path — found while
+  auditing real menu pages the same day as the first release.
+
 ## [0.1.0] - 2026-12-14
 
 ### Added

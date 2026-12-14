@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "agent-ready-shop-checker"
-version = "0.1.0"
+version = "0.1.1"
 description = "Audit a shop/menu page for machine-readable facts an AI agent needs: Schema.org data, contact/order links, visible prices, llms.txt/robots/sitemap."
 readme = "README.md"
 requires-python = ">=3.9"

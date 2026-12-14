@@ -18,7 +18,7 @@ from dataclasses import asdict, dataclass, field
 from html.parser import HTMLParser
 from typing import Callable, Iterable, Optional
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 USER_AGENT = f"AgentReadyShopChecker/{__version__} (+https://github.com/)"
 MAX_BYTES = 2_000_000
@@ -299,7 +299,10 @@ def audit_html(
     if site_files is not None:
         site_checks = [
             ("/llms.txt", "llms_txt", 2,
-             lambda body: len(body.strip()) >= 20,
+             # Reject SPA fallbacks that serve index.html for every path.
+             lambda body: len(body.strip()) >= 20
+             and "<html" not in body[:500].lower()
+             and "<!doctype" not in body[:500].lower(),
              "Publish /llms.txt: a short plain-text/Markdown summary of the "
              "shop (name, hours, menu link, ordering) for AI agents."),
             ("/robots.txt", "robots_txt", 1,

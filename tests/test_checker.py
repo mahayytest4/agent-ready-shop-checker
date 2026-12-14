@@ -105,6 +105,17 @@ class RobustnessTest(unittest.TestCase):
             checks = check_map(audit_html(html, "https://example.com/"))
             self.assertTrue(checks["prices_visible_text"].ok, snippet)
 
+    def test_llms_txt_spa_fallback_html_fails(self):
+        # Found in real audits 2026-12-14: SPA hosts serve index.html with
+        # status 200 for /llms.txt; that is not an llms.txt.
+        site_files = dict(GOOD_SITE_FILES)
+        site_files["/llms.txt"] = (
+            200, '<!DOCTYPE html>\n<html lang="ar"><head><title>Menu</title>'
+                 "</head><body>app</body></html>")
+        report = audit_html(load("complete.html"), "https://example.com/",
+                            site_files=site_files)
+        self.assertFalse(check_map(report)["llms_txt"].ok)
+
     def test_site_files_skipped_when_none(self):
         report = audit_html(load("complete.html"), "https://example.com/",
                             site_files=None)
